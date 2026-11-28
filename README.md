@@ -2,7 +2,7 @@
 
 <img src="./assets/profile-photo.jpg" width="180" alt="Jainam Sheth" />
 
-# Hey there, I'm Jainam Sheth! 👋
+# Hey there, I'm Jainam Sheth! 
 
 ### Python Developer | Django Developer | Software Developer
 
@@ -18,7 +18,7 @@
 <a href="https://www.linkedin.com/in/jainam--sheth/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
 </a>
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:jainamsheth2006@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
