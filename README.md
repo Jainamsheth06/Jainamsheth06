@@ -57,7 +57,7 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js" alt="Python and JavaScript" />
+  <img src="https://skillicons.dev/icons?i=python,js" alt="Python and ReactJS" />
 </p>
 
 ### Backend Development
@@ -163,7 +163,7 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
   <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" alt="Follow on GitHub" />
 </a>
 <a href="https://www.linkedin.com/in/jainam--sheth/">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="Connect on LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="Connect LinkedIn" />
 </a>
 
 <br/><br/>
