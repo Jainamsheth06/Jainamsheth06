@@ -180,7 +180,7 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 
 🪧 ***If you like my work,feel free to explore my repositories!***
 
-***Thanks for visiting my profile!***
+🎚️ ***Thanks for visiting my profile!***
 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:2F80ED&height=120&section=footer" alt="Decorative footer" />
