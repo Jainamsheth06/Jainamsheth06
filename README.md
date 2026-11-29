@@ -30,13 +30,13 @@
 
 Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Developer passionate about technology and building real-world applications.
 
-- 🎓 B.Sc. Computer Science & IT
-- 📅 Expected Graduation: 2027
-- 🐍 Primary Programming Language: Python
-- 🌐 Focus: Django & Backend Development
-- 🔗 Interested in REST API Development
-- 💡 Passionate about problem-solving and learning new technologies
-- 🎯 Career Goal: Grow as a professional Software Developer
+- B.Sc. Computer Science & IT
+- Expected Graduation: 2027
+- Primary Programming Language: Python
+- Focus: Django & Backend Development
+- Interested in REST API Development
+- Passionate about problem-solving and learning new technologies
+- Career Goal: Grow as a professional Software Developer
 
 ---
 
@@ -46,7 +46,7 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 
 <img src="./assets/developer-at-work.jpg" width="100%" alt="Jainam working on software development" />
 
-*Learning, exploring and building a better future through technology.*
+***Learning, exploring and building a better future through technology.***
 
 </div>
 
@@ -90,7 +90,7 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 
 ### 01. Unified Event Platform & Smart Treasure Hunt
 
-**Tech Stack:** Python | Django | MySQL | HTML | CSS | JavaScript
+***Tech Stack:*** Python | Django | MySQL | HTML | CSS | JavaScript
 
 - Event management and registration system.
 - QR-code-based treasure hunt.
@@ -99,7 +99,7 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 
 ### 02. SkillSync AI
 
-**Tech Stack:** Python | Django REST Framework | React | PostgreSQL
+***Tech Stack:*** Python | Django REST Framework | React | PostgreSQL
 
 - AI-oriented skill assessment platform.
 - Skill development and learning opportunities.
@@ -108,7 +108,7 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 
 ### 03. Healthcare & Doctor Appointment Platform
 
-**Tech Stack:** Python | Django | MySQL | REST API
+***Tech Stack:*** Python | Django | MySQL | REST API
 
 - Doctor appointment management.
 - Nearby medical store discovery.
@@ -175,12 +175,12 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 
 <div>
 
-➡️ ***I'm always open to learning,collaboration and new opportunities!***
+📮 ***I'm always open to learning,collaboration and new opportunities!***
 
 
-👉 ***If you like my work,feel free to explore my repositories!***
+🪧 ***If you like my work,feel free to explore my repositories!***
 
-**Thanks for visiting my profile!**
+***Thanks for visiting my profile!***
 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:2F80ED&height=120&section=footer" alt="Decorative footer" />
