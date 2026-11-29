@@ -13,7 +13,7 @@
 <br/>
 
 <a href="https://github.com/Jainamsheth06">
-  <img src="https://img.shields.io/badge/GitHub-Jainamsheth06-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub" />
 </a>
 <a href="https://www.linkedin.com/in/jainam--sheth/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
