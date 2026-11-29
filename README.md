@@ -57,28 +57,28 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js" alt="Python and ReactJS" />
+  <img src="https://skillicons.dev/icons?i=python,js" alt="Python and ReactJS" >
 </p>
 
 ### Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=django" alt="Django" />
-  <img src="https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework" />
-  <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge" alt="REST API" />
+  <img src="https://skillicons.dev/icons?i=django" alt="Django" >
+  <img src="https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework" >
+  <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge" alt="REST API" >
 </p>
 
 ### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS and JavaScript" />
+  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS and JavaScript" >
 </p>
 
 ### Database & Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" alt="MySQL, Git, GitHub, VS Code">
-  <img src="https://img.shields.io/badge/Antigravity-AI%20IDE-blueviolet?style=for-the-badge" alt="Antigravity">
+  <img src="https://img.shields.io/badge/Antigravity-blueviolet?style=for-the-badge" alt="Antigravity">
 </p>
 
 ---
