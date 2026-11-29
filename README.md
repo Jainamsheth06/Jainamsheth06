@@ -157,8 +157,6 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 
 <div align="center">
 
-**I'm always open to learning, collaboration and new opportunities!**
-
 <a href="https://github.com/Jainamsheth06">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub" />
 </a>
@@ -169,8 +167,10 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
   <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
 
+**I'm always open to learning, collaboration and new opportunities!**
 
-⭐ If you like my work, feel free to explore my repositories!
+
+👉 If you like my work, feel free to explore my repositories!
 
 **Thanks for visiting my profile!**
 
