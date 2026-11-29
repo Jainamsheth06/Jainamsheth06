@@ -76,9 +76,9 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 
 ### Database & Tools
 
-<p align="center">
+<p>
   <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" alt="MySQL, Git, GitHub, VS Code">
-  <img src="https://img.shields.io/badge/Antigravity-blueviolet?style=for-the-badge" alt="Antigravity">
+  <img src="https://img.shields.io/badge/Antigravity-AI%20IDE-8A2BE2?style=for-the-badge" alt="Antigravity IDE">
 </p>
 
 ---
