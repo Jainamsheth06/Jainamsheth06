@@ -170,7 +170,8 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 </div>
 
 <div>
-***I'm always open to learning,collaboration and new opportunities!***
+
+➡️ ***I'm always open to learning,collaboration and new opportunities!***
 
 
 👉 ***If you like my work,feel free to explore my repositories!***
