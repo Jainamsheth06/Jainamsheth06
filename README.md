@@ -26,7 +26,7 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Developer passionate about technology and building real-world applications.
 
@@ -52,7 +52,7 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 ### Programming Languages
 
@@ -82,7 +82,7 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 01. Unified Event Platform & Smart Treasure Hunt
 
@@ -113,7 +113,7 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <div align="center">
 
@@ -131,7 +131,7 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 
 ---
 
-## 🌱 Currently Learning
+## Currently Learning
 
 - Advanced Python Programming
 - Django & Django REST Framework
@@ -142,7 +142,7 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 
 ---
 
-## 🎯 Career Goals
+## Career Goals
 
 - [ ] Strengthen Python and Django expertise.
 - [ ] Improve Data Structures & Algorithms.
@@ -153,7 +153,7 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 
 ---
 
-## 🤝 Let's Connect
+## Let's Connect
 
 <div align="center">
 
