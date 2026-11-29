@@ -16,10 +16,10 @@
   <img src="https://img.shields.io/badge/GitHub-Jainamsheth06-181717?style=for-the-badge&logo=github" alt="GitHub" />
 </a>
 <a href="https://www.linkedin.com/in/jainam--sheth/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
 </a>
 <a href="mailto:jainamsheth2006@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
 </div>
