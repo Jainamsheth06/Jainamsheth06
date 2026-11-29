@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-photo.jpg" width="180" alt="Jainam Sheth" />
+<img src="./assets/profile-photo.jpg" width="180" alt="Jainam Sheth">
 
 # Hey there, I'm Jainam Sheth! 
 
@@ -8,18 +8,18 @@
 
 *Turning ideas into practical software solutions.*
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Python+Developer+%F0%9F%90%8D;Django+%26+REST+API+Developer;Backend+Development+Enthusiast;Always+Learning+%26+Building!" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Python+Developer+%F0%9F%90%8D;Django+%26+REST+API+Developer;Backend+Development+Enthusiast;Always+Learning+%26+Building!" alt="Typing introduction">
 
-<br/>
+<br>
 
 <a href="https://github.com/Jainamsheth06">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub" />
 </a>
 <a href="https://www.linkedin.com/in/jainam--sheth/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
 </a>
 <a href="mailto:jainamsheth2006@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
 
 </div>
@@ -77,7 +77,7 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 ### Database & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" alt="MySQL, Git, GitHub and VS Code" />
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" alt="MySQL, Git, GitHub and VS Code">
 </p>
 
 ---
@@ -117,15 +117,15 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Jainamsheth06&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Jainamsheth06&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics">
 
-<br/>
+<br>
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jainamsheth06&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jainamsheth06&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
 
-<br/>
+<br>
 
-<img width="100%" src="https://streak-stats.demolab.com?user=Jainamsheth06&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img width="100%" src="https://streak-stats.demolab.com?user=Jainamsheth06&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
 
 </div>
 
@@ -158,15 +158,6 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 <div align="center">
 
 **I'm always open to learning, collaboration and new opportunities!**
-
-<a href="https://github.com/Jainamsheth06">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="Follow on GitHub" />
-</a>
-<a href="https://www.linkedin.com/in/jainam--sheth/">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="Connect LinkedIn" />
-</a>
-
-<br/><br/>
 
 ⭐ If you like my work, feel free to explore my repositories!
 
