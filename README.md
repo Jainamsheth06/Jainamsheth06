@@ -57,7 +57,7 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js" alt="Python and ReactJS" >
+  <img src="https://skillicons.dev/icons?i=python,reactjs" alt="Python and ReactJS" >
 </p>
 
 ### Backend Development
