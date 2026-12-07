@@ -1,14 +1,15 @@
+
 <div align="center">
 
 <img src="./assets/profile-photo.jpg" width="180" alt="Jainam Sheth">
 
-# Hey there, I'm Jainam Sheth! 
+# Hey there, I'm Jainam Sheth!
 
-### Python Developer | Django Developer | Software Developer
+### Python Developer | Django Developer | React.js Developer | Software Developer
 
 *Turning ideas into practical software solutions.*
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Python+Developer+%F0%9F%90%8D;Django+%26+REST+API+Developer;Backend+Development+Enthusiast;Always+Learning+%26+Building!" alt="Typing introduction">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Python+Developer+%F0%9F%90%8D;React.js+Developer+%E2%9A%9B%EF%B8%8F;Django+%26+REST+API+Developer;Backend+Development+Enthusiast;Always+Learning+%26+Building!" alt="Typing introduction">
 
 <br>
 
@@ -33,6 +34,7 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 - B.Sc. Computer Science & IT
 - Expected Graduation: 2027
 - Primary Programming Language: Python
+- Frontend Development: React.js
 - Focus: Django & Backend Development
 - Interested in REST API Development
 - Passionate about problem-solving and learning new technologies
@@ -57,21 +59,21 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,reactjs" alt="Python and ReactJS" >
+  <img src="https://skillicons.dev/icons?i=python,react" alt="Python and React.js">
 </p>
 
 ### Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=django" alt="Django" >
-  <img src="https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework" >
-  <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge" alt="REST API" >
+  <img src="https://skillicons.dev/icons?i=django" alt="Django">
+  <img src="https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework">
+  <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge" alt="REST API">
 </p>
 
 ### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS and JavaScript" >
+  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS and JavaScript">
 </p>
 
 ### Database & Tools
@@ -99,7 +101,7 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 
 ### 02. SkillSync AI
 
-***Tech Stack:*** Python | Django REST Framework | React | PostgreSQL
+***Tech Stack:*** Python | Django REST Framework | React.js | PostgreSQL
 
 - AI-oriented skill assessment platform.
 - Skill development and learning opportunities.
@@ -131,6 +133,7 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 
 - Advanced Python Programming
 - Django & Django REST Framework
+- React.js
 - Data Structures & Algorithms
 - Backend Development
 - Database Management
@@ -144,6 +147,7 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 - [ ] Improve Data Structures & Algorithms.
 - [ ] Develop production-ready applications.
 - [ ] Build scalable REST APIs.
+- [ ] Improve React.js development skills.
 - [ ] Contribute to open-source projects.
 - [ ] Grow as a professional Software Developer.
 
@@ -167,13 +171,11 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 
 <div>
 
-📮 ***I'm always open to learning,collaboration and new opportunities!***
+📮 ***I'm always open to learning, collaboration and new opportunities!***
 
-
-🪧 ***If you like my work,feel free to explore my repositories!***
+🪧 ***If you like my work, feel free to explore my repositories!***
 
 🎚️ ***Thanks for visiting my profile!***
-
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:2F80ED&height=120&section=footer" alt="Decorative footer" />
 
