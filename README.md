@@ -121,10 +121,6 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jainamsheth06&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
-
-<br>
-
 <img width="100%" src="https://streak-stats.demolab.com?user=Jainamsheth06&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
 
 </div>
