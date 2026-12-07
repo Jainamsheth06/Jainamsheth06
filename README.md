@@ -5,11 +5,11 @@
 
 # Hey there, I'm Jainam Sheth!
 
-### Python Developer | Django Developer | React.js Developer | Software Developer
+### Python Developer | Django Developer | Frontend Developer | Software Developer
 
 *Turning ideas into practical software solutions.*
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Python+Developer+%F0%9F%90%8D;React.js+Developer+%E2%9A%9B%EF%B8%8F;Django+%26+REST+API+Developer;Backend+Development+Enthusiast;Always+Learning+%26+Building!" alt="Typing introduction">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Python+Developer+%F0%9F%90%8D;Django+%26+REST+API+Developer;React.js+Frontend+Developer;Backend+Development+Enthusiast;Always+Learning+%26+Building!" alt="Typing introduction">
 
 <br>
 
@@ -34,8 +34,8 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 - B.Sc. Computer Science & IT
 - Expected Graduation: 2027
 - Primary Programming Language: Python
-- Frontend Development: React.js
 - Focus: Django & Backend Development
+- Frontend Development: React.js, HTML, CSS & JavaScript
 - Interested in REST API Development
 - Passionate about problem-solving and learning new technologies
 - Career Goal: Grow as a professional Software Developer
@@ -59,7 +59,7 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,react" alt="Python and React.js">
+  <img src="https://skillicons.dev/icons?i=python" alt="Python">
 </p>
 
 ### Backend Development
@@ -73,7 +73,7 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 ### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS and JavaScript">
+  <img src="https://skillicons.dev/icons?i=react,html,css,js" alt="React.js, HTML, CSS and JavaScript">
 </p>
 
 ### Database & Tools
