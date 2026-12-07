@@ -140,7 +140,7 @@ Hello! I'm Jainam Sheth, a Computer Science student and aspiring Software Develo
 
 ## Career Goals
 
-- [ ] Strengthen Python and Django expertise.
+- ( ) Strengthen Python and Django expertise.
 - [ ] Improve Data Structures & Algorithms.
 - [ ] Develop production-ready applications.
 - [ ] Build scalable REST APIs.
